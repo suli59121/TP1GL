@@ -33,14 +33,14 @@ public class System_hospitalier {
         System.out.println(comparaisonDonnees);
     }
 
-    private String analyserRequete(Requête requête) {
-        
-        return "requête analysée";
-    }
+    private String analyserRequete(Requete requete) {
+    // Modification pour le TP :
+    return "Analyse détaillée des symptômes de la requête du patient afin d'identifier les pathologies potentielles."; 
+}
 
     private String comparerDonnes() {
-        
-        return "Cluster trouvé";
-    }
+    // Modification pour le TP :
+    return "Comparaison des données de la requête actuelle avec la base de données historique pour détecter des similitudes ou des clusters épidémiques.";
+}
 
 }
